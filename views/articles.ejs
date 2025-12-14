@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div style="background-color: orange; color: white; padding: 20px;">
+    <% for (let article of allArticles){ %>
+      <div>
+      </div>
+        <h1 style="background-color: blue;"> <%= article.title %></h1>
+        <br />
+        <h2 style="background-color: blue;"> <%= article.body %></h2>
+    <%}%>
+</div>
+
+</body>
+</html>
+
+<!-- 
+const { MongoClient, ServerApiVersion } = require('mongodb');
+const uri = "mongodb+srv://Kosper2026:moKosper2003#2026@articles.sifo3fk.mongodb.net/?appName=Articles";
+
+// Create a MongoClient with a MongoClientOptions object to set the Stable API version
+const client = new MongoClient(uri, {
+  serverApi: {
+    version: ServerApiVersion.v1,
+    strict: true,
+    deprecationErrors: true,
+  }
+});
+
+async function run() {
+  try {
+    // Connect the client to the server	(optional starting in v4.7)
+    await client.connect();
+    // Send a ping to confirm a successful connection
+    await client.db("admin").command({ ping: 1 });
+    console.log("Pinged your deployment. You successfully connected to MongoDB!");
+  } finally {
+    // Ensures that the client will close when you finish/error
+    await client.close();
+  }
+}
+run().catch(console.dir);
+ -->
